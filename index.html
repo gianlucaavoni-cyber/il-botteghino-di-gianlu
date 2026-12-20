@@ -1,0 +1,2481 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Il Botteghino di Gianlu — Falegnameria Artigianale e Legni di Recupero</title>
+  <meta name="description" content="Il Botteghino di Gianlu a Botteghino di Zocca (Val di Zena, Pianoro, BO): lampade artigianali, scatoline e manufatti unici realizzati con legni di recupero e filosofia Kintsugi.">
+  <meta name="theme-color" content="#2D4A3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232D4A3E'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23E7B882' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia, serif' font-style='italic' font-weight='700' font-size='26' fill='%23FFFDF9'%3EBG%3C/text%3E%3C/svg%3E">
+  <meta property="og:title" content="Il Botteghino di Gianlu — Falegnameria Artigianale">
+  <meta property="og:description" content="Dove la materia dimenticata ritrova forma e luce. Lampade, scatoline e creazioni in legno di recupero dalla Val di Zena.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  
+  <!-- Google Fonts: Plus Jakarta Sans (UI Moderna) + Playfair Display (Tipografia Artigianale) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    /* ==========================================================================
+       DESIGN SYSTEM & VARIABLES
+       ========================================================================== */
+    :root {
+      /* Palette Cromatiche Naturali */
+      --bg-main: #FAF8F5;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F2ECE4;
+      --bg-dark: #1C1917;
+      
+      --text-main: #1C1917;
+      --text-muted: #57534E;
+      --text-light: #A8A29E;
+      
+      --brand-primary: #2D4A3E;    /* Verde Bosco Profondo */
+      --brand-primary-hover: #1E332B;
+      --brand-accent: #8C5638;     /* Noce / Terracotta */
+      --brand-accent-subtle: #F7F1EC;
+      --brand-amber: #D97706;      /* Ambra / Resina */
+      
+      --border-subtle: rgba(28, 25, 23, 0.08);
+      --border-strong: rgba(28, 25, 23, 0.16);
+      
+      --glass-bg: rgba(250, 248, 245, 0.88);
+      
+      /* Tipografia */
+      --font-ui: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-display: 'Playfair Display', Georgia, serif;
+      
+      /* Ombreggiature & Raccordi */
+      --shadow-sm: 0 2px 4px rgba(28, 25, 23, 0.03);
+      --shadow-md: 0 12px 24px -6px rgba(28, 25, 23, 0.06), 0 4px 8px -2px rgba(28, 25, 23, 0.04);
+      --shadow-lg: 0 24px 48px -12px rgba(28, 25, 23, 0.10);
+      
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 24px;
+      --radius-pill: 9999px;
+      
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-fast: all 0.25s var(--ease-out);
+      --transition-smooth: all 0.4s var(--ease-out);
+    }
+
+    /* ==========================================================================
+       RESET & STILI DI BASE
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-ui);
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* ==========================================================================
+       HEADER & NAVBAR GLASSMORFICA
+       ========================================================================== */
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0.65rem 1.5rem;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-container nav {
+      width: 100%;
+    }
+
+    .nav-menu {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.3rem;
+      list-style: none;
+      background: var(--bg-subtle);
+      padding: 0.3rem 0.5rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-subtle);
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        justify-content: center;
+      }
+    }
+
+    .nav-link {
+      padding: 0.4rem 0.8rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      border-radius: var(--radius-pill);
+      transition: var(--transition-fast);
+    }
+
+    .nav-link:hover {
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.7);
+    }
+
+    .nav-link.is-active-nav {
+      color: var(--brand-primary);
+      background: #FFFFFF;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-link:focus-visible,
+    .btn-cta-nav:focus-visible,
+    .btn-primary:focus-visible,
+    .btn-secondary:focus-visible,
+    .btn-tertiary:focus-visible,
+    .btn-quaternary:focus-visible,
+    .page-btn:focus-visible,
+    .lightbox-tool-btn:focus-visible,
+    .lightbox-close:focus-visible {
+      outline: 2px solid var(--brand-accent);
+      outline-offset: 2px;
+    }
+
+    .form-status {
+      margin-top: 0.75rem;
+      padding: 0.7rem 0.9rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: none;
+    }
+
+    .form-status.is-visible {
+      display: block;
+      background: #ECFDF5;
+      color: #065F46;
+      border: 1px solid #A7F3D0;
+    }
+
+    .form-status.is-error {
+      display: block;
+      background: #FEF2F2;
+      color: #991B1B;
+      border: 1px solid #FECACA;
+    }
+
+    .btn-cta-nav {
+      background: var(--brand-primary);
+      color: #FFF !important;
+      padding: 0.4rem 1rem;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      font-size: 0.82rem;
+      box-shadow: 0 2px 8px rgba(45, 74, 62, 0.2);
+      transition: var(--transition-fast);
+    }
+
+    .btn-cta-nav:hover {
+      background: var(--brand-primary-hover);
+      transform: translateY(-1px);
+    }
+
+    /* ==========================================================================
+       GESTIONE PAGINE (Solo la sezione attiva è visibile, Home nascosta altrove)
+       ========================================================================== */
+    .page-section {
+      display: none;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: var(--transition-smooth);
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.25rem 1.5rem 2.5rem;
+      scroll-margin-top: 80px;
+    }
+
+    .page-section.is-active {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Home: brand più in alto con maggiore spazio rispetto alle altre scritte */
+    #home.page-section {
+      padding-top: 0.75rem;
+      padding-bottom: 3rem;
+    }
+
+    #home .hero-card {
+      min-height: calc(100vh - 76px);
+      min-height: calc(100dvh - 76px);
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: clamp(1.75rem, 4vh, 2.5rem);
+      padding-bottom: 2.75rem;
+      margin-bottom: 2.75rem;
+    }
+
+    #home .hero-content {
+      min-height: calc(100vh - 76px - 5rem);
+      min-height: calc(100dvh - 76px - 5rem);
+      justify-content: flex-start;
+      gap: clamp(5rem, 12vh, 8.5rem);
+    }
+
+    .hero-lower {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-top: auto;
+      margin-bottom: clamp(1rem, 4vh, 2.5rem);
+    }
+
+    @media (max-height: 720px) {
+      #home .hero-card {
+        padding: 1.25rem 1.75rem 1.75rem;
+      }
+
+      #home .hero-content {
+        min-height: auto;
+        gap: 4rem;
+      }
+
+      #home .hero-subtitle {
+        margin-bottom: 1.15rem;
+      }
+    }
+
+    /* ==========================================================================
+       HERO & BENTO GRID SYSTEM
+       ========================================================================== */
+    .hero-card {
+      background: linear-gradient(135deg, #2D4A3E 0%, #1A2E26 100%);
+      color: #FFF;
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2.5rem 2.5rem;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(217, 119, 6, 0.15) 0%, rgba(0,0,0,0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      width: 100%;
+      max-width: none;
+      position: relative;
+      z-index: 2;
+      overflow: visible;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero-brand-row {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      margin-bottom: 0;
+    }
+
+    .hero-brand-text {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    @keyframes lampeggio-scritta {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.15; }
+    }
+
+    .hero-brand-display {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 600;
+      font-size: clamp(2.25rem, 5vw, 4.15rem);
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      padding-top: 0.05em;
+      padding-bottom: 0.14em;
+      overflow: visible;
+      width: auto;
+      max-width: 100%;
+      margin-bottom: 0.45rem;
+      background: linear-gradient(95deg, #FFFDF9 0%, #F4DFC2 55%, #E7B882 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+      animation: lampeggio-scritta 3.2s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-brand-display {
+        animation: none;
+      }
+    }
+
+    .pill-tag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.3rem 0.8rem;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-pill);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 0.25rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.6vw, 2.85rem);
+      line-height: 1.16;
+      font-weight: 700;
+      margin: 0 auto 1.15rem;
+      max-width: 780px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.08rem;
+      color: rgba(255, 255, 255, 0.88);
+      margin: 0 auto 1.85rem;
+      max-width: 640px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary, .btn-secondary, .btn-tertiary, .btn-quaternary {
+      padding: 0.55rem 1rem !important;
+      font-size: 0.82rem !important;
+      white-space: nowrap;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: var(--transition-fast);
+    }
+
+    .btn-primary {
+      background: var(--brand-accent);
+      color: #FFF;
+      box-shadow: 0 4px 14px rgba(140, 86, 56, 0.3);
+    }
+
+    .btn-primary:hover {
+      background: #73442A;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFF;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.22);
+      transform: translateY(-1px);
+    }
+
+    .btn-tertiary {
+      background: rgba(200, 119, 6, 0.55);
+      color: #FFF;
+      box-shadow: 0 4px 14px rgba(140, 86, 56, 0.25);
+    }
+
+    .btn-tertiary:hover {
+      background: rgba(200, 119, 6, 0.75);
+      transform: translateY(-1px);
+    }
+
+    .btn-quaternary {
+      background: #0D9488;
+      color: #FFF;
+      box-shadow: 0 4px 14px rgba(13, 148, 136, 0.3);
+    }
+
+    .btn-quaternary:hover {
+      background: #0F766E;
+      transform: translateY(-1px);
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .bento-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.4rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition-fast);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .bento-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    #chi-sono .bento-card {
+      background: linear-gradient(145deg, #F3ECE2 0%, #EAE0D2 100%);
+      border: 1px solid rgba(140, 86, 56, 0.22);
+      padding: 1.75rem 2rem;
+    }
+
+    #chi-sono .card-desc {
+      color: #3E3A36;
+    }
+
+    .col-12 { grid-column: span 12; }
+    .col-8  { grid-column: span 8; }
+    .col-6  { grid-column: span 6; }
+    .col-4  { grid-column: span 4; }
+
+    @media (max-width: 900px) {
+      .col-8, .col-6, .col-4 { grid-column: span 12; }
+    }
+
+    .section-header-bar {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.75rem;
+    }
+
+    .card-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-accent);
+      margin-bottom: 0.2rem;
+    }
+
+    .card-title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 0.35rem;
+      line-height: 1.2;
+    }
+
+    .card-desc {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .map-frame-wrapper {
+      width: 100%;
+      height: 290px;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: #1A2E26;
+      margin-bottom: 1rem;
+    }
+
+    .map-frame-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    /* ==========================================================================
+       GRIGLIA FOTOGRAFICA PRODOTTI (Sempre 3 colonne per riga da sx a dx)
+       ========================================================================== */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    @media (max-width: 960px) {
+      .product-grid {
+        gap: 0.8rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-section {
+        padding: 0.85rem 0.75rem 2rem;
+      }
+
+      .bento-card {
+        padding: 0.9rem;
+      }
+
+      #chi-sono .bento-card {
+        padding: 1.25rem;
+      }
+
+      .product-grid {
+        gap: 0.5rem;
+      }
+
+      .product-img-wrapper {
+        height: 120px !important;
+      }
+
+      .product-body {
+        padding: 0.6rem;
+      }
+
+      .product-title {
+        font-size: 0.92rem;
+        margin-bottom: 0.25rem;
+      }
+
+      .product-desc {
+        font-size: 0.72rem;
+        margin-bottom: 0.5rem;
+        line-height: 1.35;
+      }
+
+      .product-meta {
+        gap: 0.25rem;
+        margin-bottom: 0.55rem;
+      }
+
+      .spec-chip {
+        font-size: 0.6rem;
+        padding: 0.1rem 0.35rem;
+      }
+
+      .product-body .btn-primary {
+        padding: 0.4rem 0.5rem !important;
+        font-size: 0.7rem !important;
+      }
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition-fast);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card.is-hidden-page {
+      display: none;
+    }
+
+    .product-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    .product-img-wrapper {
+      width: 100%;
+      height: 195px;
+      overflow: hidden;
+      position: relative;
+      background: var(--bg-subtle);
+      flex-shrink: 0;
+    }
+
+    .product-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      cursor: zoom-in;
+      transition: transform 0.5s var(--ease-out);
+    }
+
+    .product-card:hover .product-img {
+      transform: scale(1.04);
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 0.6rem;
+      right: 0.6rem;
+      z-index: 2;
+      background: rgba(28, 25, 23, 0.78);
+      color: #FFF;
+      backdrop-filter: blur(8px);
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.7rem;
+      font-weight: 600;
+    }
+
+    .btn-zoom-img {
+      position: absolute;
+      bottom: 0.6rem;
+      right: 0.6rem;
+      z-index: 2;
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(28, 25, 23, 0.78);
+      color: #FFF;
+      backdrop-filter: blur(8px);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition-fast);
+    }
+
+    .btn-zoom-img:hover {
+      background: var(--brand-primary);
+      transform: scale(1.08);
+    }
+
+    .btn-zoom-img:focus-visible {
+      outline: 2px solid #FFF;
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 640px) {
+      .btn-zoom-img {
+        width: 26px;
+        height: 26px;
+        bottom: 0.35rem;
+        right: 0.35rem;
+      }
+
+      .btn-zoom-img svg {
+        width: 13px;
+        height: 13px;
+      }
+    }
+
+    .product-body {
+      padding: 0.85rem 1rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
+    .product-title {
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 0.3rem;
+      line-height: 1.25;
+    }
+
+    .product-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 0.65rem;
+      line-height: 1.4;
+    }
+
+    .product-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .spec-chip {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border-subtle);
+      padding: 0.14rem 0.48rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.68rem;
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       CONTROLLI DI PAGINAZIONE (3 ELEMENTI PER VIDEATA)
+       ========================================================================== */
+    .pagination-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .pagination-bar[hidden] {
+      display: none;
+    }
+
+    .pagination-info {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .pagination-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .page-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-main);
+      color: var(--text-main);
+      padding: 0.35rem 0.7rem;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition-fast);
+    }
+
+    .page-btn:hover:not(:disabled) {
+      background: var(--bg-subtle);
+      border-color: var(--brand-primary);
+    }
+
+    .page-btn.is-active {
+      background: var(--brand-primary);
+      color: #FFF;
+      border-color: var(--brand-primary);
+    }
+
+    .page-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    /* ==========================================================================
+       LIGHTBOX A SCHERMO INTERO CON ZOOM & PAN
+       ========================================================================== */
+    .lightbox-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(15, 13, 12, 0.94);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      opacity: 0;
+      transition: opacity 0.25s var(--ease-out);
+      user-select: none;
+    }
+
+    .lightbox-modal.is-open {
+      display: flex;
+      opacity: 1;
+    }
+
+    .lightbox-content {
+      position: relative;
+      width: 100%;
+      max-width: 94vw;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+
+    .lightbox-viewport {
+      width: 100%;
+      height: 78vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-radius: var(--radius-md);
+      touch-action: none;
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 78vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      background: #141210;
+      transform-origin: center center;
+      cursor: zoom-in;
+      transition: transform 0.14s var(--ease-out);
+    }
+
+    .lightbox-img.is-zoomed {
+      cursor: grab;
+      transition: none;
+    }
+
+    .lightbox-img.is-dragging {
+      cursor: grabbing;
+    }
+
+    .lightbox-toolbar {
+      position: fixed;
+      top: 1.25rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2010;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem 0.55rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(28, 25, 23, 0.88);
+      backdrop-filter: blur(8px);
+    }
+
+    .lightbox-tool-btn {
+      min-width: 34px;
+      height: 32px;
+      padding: 0 0.65rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFF;
+      font-family: var(--font-ui);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition-fast);
+    }
+
+    .lightbox-tool-btn:hover {
+      background: var(--brand-accent);
+    }
+
+    .lightbox-zoom-label {
+      color: #F5F5F4;
+      font-size: 0.8rem;
+      font-weight: 700;
+      min-width: 48px;
+      text-align: center;
+    }
+
+    .lightbox-caption {
+      color: #F5F5F4;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-align: center;
+      max-width: 80ch;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 1.25rem;
+      right: 1.25rem;
+      z-index: 2010;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(28, 25, 23, 0.85);
+      color: #FFF;
+      font-size: 1.5rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition-fast);
+    }
+
+    .lightbox-close:hover {
+      background: var(--brand-accent);
+      transform: scale(1.06);
+    }
+
+    /* Workflow Pipeline Components */
+    .pipeline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.65rem;
+      margin-top: 0.75rem;
+    }
+
+    .pipeline-step {
+      background: var(--bg-main);
+      border: 1px solid var(--border-subtle);
+      padding: 0.65rem 0.8rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .pipeline-num {
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--brand-accent);
+      margin-bottom: 0.15rem;
+    }
+
+    .pipeline-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    /* Modulo di contatto */
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .form-input, .form-textarea {
+      width: 100%;
+      padding: 0.7rem 0.95rem;
+      background: var(--bg-main);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-ui);
+      font-size: 0.9rem;
+      color: var(--text-main);
+      transition: var(--transition-fast);
+    }
+
+    .form-input:focus, .form-textarea:focus {
+      outline: none;
+      border-color: var(--brand-primary);
+      box-shadow: 0 0 0 3px rgba(45, 74, 62, 0.12);
+      background: #FFF;
+    }
+
+    /* Footer */
+    .app-footer {
+      background: var(--bg-dark);
+      color: #FFF;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 1.75rem 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-text {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER / NAVBAR GLASSMORFICA
+       ========================================================================== -->
+  <header class="app-header">
+    <div class="nav-container">
+      <nav aria-label="Dashboard di navigazione">
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#chi-sono" class="nav-link">Chi Sono</a></li>
+          <li><a href="#lampade" class="nav-link">Lampade</a></li>
+          <li><a href="#scatoline" class="nav-link">Scatoline</a></li>
+          <li><a href="#altro" class="nav-link">Altro</a></li>
+          <li><a href="#video" class="nav-link">Video</a></li>
+          <li><a href="#dove-siamo" class="nav-link">Dove Siamo</a></li>
+          <li><a href="#contatti" class="btn-cta-nav">Ordina / Contatti</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         PAGE 1: HOME PAGE
+         ========================================================================== -->
+    <section id="home" class="page-section is-active">
+      <div class="hero-card">
+        <div class="hero-content">
+          <div class="hero-brand-row">
+            <div class="hero-brand-text">
+              <div class="hero-brand-display">Il Botteghino di Gianlu</div>
+              <div class="pill-tag">Legno di recupero e Kintsugi artigianale</div>
+            </div>
+          </div>
+
+          <div class="hero-lower">
+            <h1 class="hero-title">Dove la materia dimenticata ritrova forma e luce.</h1>
+            <p class="hero-subtitle">
+              Un laboratorio nel cuore di Botteghino di Zocca. Qui trasformo i legni restituiti dalle alluvioni della Val di Zena in opere uniche, custodi di una nuova rinascita.
+            </p>
+            <div class="hero-actions">
+              <a href="#lampade" class="btn-primary">Esplora le Lampade</a>
+              <a href="#scatoline" class="btn-secondary">Scopri le Scatoline</a>
+              <a href="#altro" class="btn-tertiary">Altri Manufatti</a>
+              <a href="#video" class="btn-quaternary">Guarda i video</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vetrina Anteprima Foto Reali -->
+      <div class="bento-card col-12">
+        <h2 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 0.25rem;">Creazioni in Evidenza</h2>
+        <div class="product-grid" data-per-page="3">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Punto Luce Unico</span>
+              <img src="images/lampada-imperiale.jpg" alt="Lampade artigianali con legno di recupero" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampade della Rinascita</h3>
+                <p class="product-desc">
+                  Realizzate da tronchi di recupero del torrente Zena con luci e cablaggi vintage.
+                </p>
+              </div>
+              <a href="#lampade" class="btn-primary" style="width: 100%; justify-content: center;">Vedi Collezione Lampade</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Incastri Pregiati</span>
+              <img src="images/scatolina-meraviglia2.jpg" alt="Scatoline artigianali costruite a mano" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scrigni e Scatoline</h3>
+                <p class="product-desc">
+                  Lavorazioni con legni di faggio, ulivo e noce, ideali per custodire pensieri e ricordi.
+                </p>
+              </div>
+              <a href="#scatoline" class="btn-primary" style="width: 100%; justify-content: center;">Vedi Collezione Scatoline</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Tanti oggetti</span>
+              <img src="images/altri-tagliere3d.jpg" alt="Oggetti particolari e unici" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Altri Manufatti</h3>
+                <p class="product-desc">
+                  Realizzati con ciò che la natura ha saputo offrire.
+                </p>
+              </div>
+              <a href="#altro" class="btn-primary" style="width: 100%; justify-content: center;">Vedi Collezione Altri Manufatti</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 2: CHI SONO
+         ========================================================================== -->
+    <section id="chi-sono" class="page-section">
+      <div class="bento-card col-12">
+        <div class="card-label">Il Laboratorio</div>
+        <h1 class="card-title" style="font-size: 1.9rem;">La Storia del Botteghino di Gianlu</h1>
+        <p class="card-desc" style="font-size: 0.98rem; line-height: 1.45;">
+          Il Botteghino di Gianlu è un luogo dove il tempo scorre lento e la materia prende forma. In queste terre martoriate dalle alluvioni, un tronco che galleggia, un ramo spezzato o una radice divelta, rappresentano la materia prima per eccellenza.
+        </p>
+        <p class="card-desc" style="font-size: 0.98rem; line-height: 1.45;">
+          Le lampade nascono per riportare la luce nelle case e infondere nuova speranza, mentre le scatoline si configurano come scrigni che custodiscono i segreti di pensieri antichi. Ciascun pezzo racconta la storia singolare di un mondo sommerso ma vivo.
+        </p>
+        <p class="card-desc" style="font-size: 0.98rem; line-height: 1.45;">
+          Nasce così il Botteghino di Gianlu; una parete attrezzata, il profumo del legno buono, la grafite che segna i pezzi da lavorare, il suono sordo del legno massello, la lucentezza del legno levigato, la colla che mantiene insieme, l’odore dell’olio che impregna i manufatti.
+        </p>
+        <p class="card-desc" style="font-size: 0.98rem; line-height: 1.45;">
+          Il risultato sono oggetti differenti gli uni dagli altri per costruzione, per tipologia, per finitura. Ciascuno con una storia singolare, tutta sua, che racconta la vita di queste terre, degli uomini che la abitano, di un mondo che non si vede ma che esiste, di ferite che rimarranno per sempre.
+        </p>
+        <p class="card-desc" style="font-size: 0.98rem; line-height: 1.45;">
+          Il mio lavoro è proprio questo: cercare di tenere insieme pezzi come l’arte giapponese del Kintsugi.
+        </p>
+        <p class="card-desc" style="font-size: 0.98rem; line-height: 1.45; margin-bottom: 0;">
+          Lascio visibili le ferite, i nodi, le storture rendendo la fragilità un punto di forza e perfezione. Ogni manufatto in legno è unico e irripetibile per via di quel particolare che definisce l’unicità dell’oggetto.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 3: LAMPADE
+         ========================================================================== -->
+    <section id="lampade" class="page-section">
+      <div class="bento-card col-12">
+        <div class="section-header-bar">
+          <div>
+            <div class="card-label">Collezione Punti Luce</div>
+            <h1 class="card-title">Le Mie Lampade</h1>
+            <p class="card-desc" style="margin-bottom: 0;">
+              Ogni lampada è un'opera unica ricavata da rami e tronchi restituiti dal torrente Zena, lavorata manualmente per preservare le forme plasmate dall'acqua.
+            </p>
+          </div>
+        </div>
+        <div class="product-grid" data-per-page="3">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-luna.jpg" alt="Lampada luna" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "luna"</h3>
+                <p class="product-desc">Struttura interamente in legno di pioppo scortecciato a mano.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Legno di recupero</span>
+                  <span class="spec-chip">Finitura a impregnante</span>
+                  <span class="spec-chip">Attacco luce E27</span>
+                  <span class="spec-chip">Torrente Zena</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-primitivo.jpg" alt="Lampada primitivo" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "primitivo"</h3>
+                <p class="product-desc">Meravigliosa creazione in legno di castagno e faggio e base circolare zavorrata per una perfetta stabilità d'arredo.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Doppia illuminazione</span>
+                  <span class="spec-chip">Portalampada Vintage</span>
+                  <span class="spec-chip">Cavo Tessile</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-doppino.jpg" alt="Lampada doppino" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "doppino"</h3>
+                <p class="product-desc">Doppio punto luce in legno di castagno e quercia con corda tessile.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Doppia illuminazione</span>
+                  <span class="spec-chip">Doppio paralume</span>
+                  <span class="spec-chip">Cavo tessile</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-lampara.jpg" alt="Lampada lampara" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "lampara"</h3>
+                <p class="product-desc">Struttura impilata in legno di faggio.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Legno lavorato</span>
+                  <span class="spec-chip">Singoli pezzi impilati</span>
+                  <span class="spec-chip">Luce soffusa</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-serpente.jpg" alt="Lampada serpente" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "serpente"</h3>
+                <p class="product-desc">Struttura costituita da radice contorta con base in legno di quercia.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Legno del torrente Zena</span>
+                  <span class="spec-chip">Finitura a impregnante</span>
+                  <span class="spec-chip">Attacco luce E27</span>
+                  <span class="spec-chip">Filo tessile</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo Unico</span>
+              <img src="images/lampada-duo.jpg" alt="Lampada duo" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "duo"</h3>
+                <p class="product-desc">L'intero manufatto è costruito, base compresa, da legno di quercia essicato 1 anno.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Legno di Casola Canina</span>
+                  <span class="spec-chip">Doppio attacco E14</span>
+                  <span class="spec-chip">Adatto a piccoli spazi</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo Unico</span>
+              <img src="images/lampada-imperiale.jpg" alt="Lampada imperiale" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "imperiale"</h3>
+                <p class="product-desc">Costruzione elegante con doppio punto luce per un'atmosfera unica.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Doppio attacco E27</span>
+                  <span class="spec-chip">Filo tessile vintage</span>
+                  <span class="spec-chip">Finitura satinata</span>
+                  <span class="spec-chip">Molto elegante</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-radice.jpg" alt="Lampada radice" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "radice"</h3>
+                <p class="product-desc">Radice recuperata dal torrente Zena in località Botteghino di Zocca.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Radice</span>
+                  <span class="spec-chip">Filo plastico vintage</span>
+                  <span class="spec-chip">Colorata in marrone scuro</span>
+                  <span class="spec-chip">Finitura ad olio</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-rustico.jpg" alt="Lampada rustico" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "rustico"</h3>
+                <p class="product-desc">Piccoli legnetti inseriti a raggera su base rotonda, incollati e legati.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Base di pioppo</span>
+                  <span class="spec-chip">Legnetti di pioppo</span>
+                  <span class="spec-chip">Non verniciati, grezzi</span>
+                  <span class="spec-chip">Corda rustica</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo Unico</span>
+              <img src="images/lampada-solitario.jpg" alt="Lampada solitario" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "solitario"</h3>
+                <p class="product-desc">Lavorazione su legno di betulla per risaltarne trama e nervature.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Pezzo unico in betulla</span>
+                  <span class="spec-chip">Carteggiatura grossolana</span>
+                  <span class="spec-chip">Finitura ad impregnante cerato</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-stelo.jpg" alt="Lampada stelo" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "stelo"</h3>
+                <p class="product-desc">Elemento ricavato da ramo reciso di pianta da alto fusto appoggiato su base di quercia.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Manufatto scortecciato</span>
+                  <span class="spec-chip">Levigato e colorato</span>
+                  <span class="spec-chip">Luci con attacco usb</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-tulipano.jpg" alt="Lampada tulipano" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "tulipano"</h3>
+                <p class="product-desc">Base ampia in legno di abete su cui è stata montata la parte aerea dalla forma e dalle caratteristiche particolari.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Legno colorato con impregnante</span>
+                  <span class="spec-chip">Lampada E27</span>
+                  <span class="spec-chip">Filo plastico vintage</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-vela.jpg" alt="Lampada vela" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "vela"</h3>
+                <p class="product-desc">Frammento di ramo grezzo a cui è stata applicata una finitura trasparente cerata.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Ramo rustico</span>
+                  <span class="spec-chip">Lavorazione minima</span>
+                  <span class="spec-chip">Base in abete colorato</span>
+                  <span class="spec-chip">Portalampada E27</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/lampada-ricucita.jpg" alt="Lampada ricucita" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "ricucita"</h3>
+                <p class="product-desc">Particolare creazione ottenuta da legno di pioppo lavorato alla fiamma e anticato.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Bruciature controllate</span>
+                  <span class="spec-chip">Filo plastico intrecciato</span>
+                  <span class="spec-chip">Portalampada E27</span>
+                  <span class="spec-chip">Finitura a impregnante trasparente</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo Unico</span>
+              <img src="images/lampada-anima.jpg" alt="Lampada anima" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "anima"</h3>
+                <p class="product-desc">Base in legno di frassino e corpo ricavato da ramo di robinia scortecciato e rifinito.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Filo in tessuto</span>
+                  <span class="spec-chip">Portalampada E27</span>
+                  <span class="spec-chip">Spina e interruttore trasparenti</span>
+                  <span class="spec-chip">Doppia mano di impregnante trasparente</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo Unico</span>
+              <img src="images/lampada-monopattino.jpg" alt="Lampada monopattino" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Lampada "monopattino"</h3>
+                <p class="product-desc">Ramo di quercia su base di frassino con particolare paralume costituito da piccoli bastoncini sbiancati fermati con colla e filo.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Portalampada E14</span>
+                  <span class="spec-chip">Filo in tessuto</span>
+                  <span class="spec-chip">Paralume in legno con anima in ferro</span>
+                  <span class="spec-chip">Finitura a impregnante trasparente</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Informazioni</a>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 1.25rem;">
+          <h3 style="font-size: 0.95rem; font-weight: 700; margin-bottom: 0.35rem;">Fasi del Processo di Lavorazione:</h3>
+          <div class="pipeline-grid">
+            <div class="pipeline-step"><div class="pipeline-num">FASE 01</div><div class="pipeline-title">Asciugatura naturale</div></div>
+            <div class="pipeline-step"><div class="pipeline-num">FASE 02</div><div class="pipeline-title">Pulitura, scortecciamento e spazzolatura</div></div>
+            <div class="pipeline-step"><div class="pipeline-num">FASE 03</div><div class="pipeline-title">Carteggiatura con grane progressive</div></div>
+            <div class="pipeline-step"><div class="pipeline-num">FASE 04</div><div class="pipeline-title">Doppio strato di impregnante trasparente</div></div>
+            <div class="pipeline-step"><div class="pipeline-num">FASE 05</div><div class="pipeline-title">Cablaggio Tessile Vintage E27/E14</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 4: SCATOLINE
+         ========================================================================== -->
+    <section id="scatoline" class="page-section">
+      <div class="bento-card col-12">
+        <div class="section-header-bar">
+          <div>
+            <div class="card-label">Essenze e Incastri</div>
+            <h1 class="card-title">Le Mie Scatoline</h1>
+            <p class="card-desc" style="margin-bottom: 0;">
+              Scrigni che custodiscono ricordi. Lavorati a mano, in varie forme e finiture naturali con incastri a coda di rondine, a 45 gradi e tante altre tipologie.
+            </p>
+          </div>
+        </div>
+        <div class="product-grid" data-per-page="3">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo unico</span>
+              <img src="images/scatolina-natura.jpg" alt="Scatolina natura" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "natura"</h3>
+                <p class="product-desc">Scatolina rettangolare in legno di quercia e coperchio superiore in legno di rovere dalle venature calde e marcate.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Legno di quercia</span>
+                  <span class="spec-chip">Coperchio in rovere</span>
+                  <span class="spec-chip">Olio di Tung</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/scatolina-chiara.jpg" alt="Scatolina chiara" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "chiara"</h3>
+                <p class="product-desc">Scatola in legno di faggio con coperchio e fondo in compensato.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Apertura a slitta</span>
+                  <span class="spec-chip">Inserto in noce</span>
+                  <span class="spec-chip">Leggera e capiente</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/scatolina-mamma.jpg" alt="Scatolina mamma" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "mamma"</h3>
+                <p class="product-desc">Scatola in legno di abete con chiusure e cerniere in metallo color oro.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Scritta eseguita a fresa</span>
+                  <span class="spec-chip">Chiusura a clip</span>
+                  <span class="spec-chip">Olio di lino cotto</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo unico</span>
+              <img src="images/scatolina-botte.jpg" alt="Scatolina botte" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "botte"</h3>
+                <p class="product-desc">Scrigno dalla forma originale costruito con legno di abete, rovere e noce.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Forma cilindrica</span>
+                  <span class="spec-chip">Coperchio con chiusura a scomparsa</span>
+                  <span class="spec-chip">Rifinita con olio danese</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo unico</span>
+              <img src="images/scatolina-barocco.jpg" alt="Scatolina barocco" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "barocco"</h3>
+                <p class="product-desc">Elegante, dal sistema di chiusura in metallo pregiato. Costruita in legno di faggio con parti in compensato di pioppo.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Rivestita internamente</span>
+                  <span class="spec-chip">Cerniere esterne colore oro</span>
+                  <span class="spec-chip">Finitura con olio di arancio</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo unico</span>
+              <img src="images/scatolina-bicolore.jpg" alt="Scatolina bicolore" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "bicolore"</h3>
+                <p class="product-desc">Grazioso box foderato sul fondo con panno colore blu. Legni di mogano, frassino e multistrato.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Doppia essenza sul coperchio</span>
+                  <span class="spec-chip">Tutto legno senza ferramenta</span>
+                  <span class="spec-chip">Levigata fino a grana 150</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/scatolina-eva.jpg" alt="Scatolina Eva" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "Eva"</h3>
+                <p class="product-desc">Per tale scrigno sono stati utilizzati legno di wengè e legno di noce.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Apertura a scorrimento</span>
+                  <span class="spec-chip">Nome inciso a fresa</span>
+                  <span class="spec-chip">Finitura ad olio di tung</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo Unico</span>
+              <img src="images/scatolina-piccolina.jpg" alt="Scatolina piccolina" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "piccolina"</h3>
+                <p class="product-desc">Interamente costruita in legno di quercia recuperato da ramaglia da ardere. Coperchio in legno di rovere.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Cerniere colore oro</span>
+                  <span class="spec-chip">Chiusura del coperchio a calamita</span>
+                  <span class="spec-chip">Carteggiatura fino a grana 180</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo Unico</span>
+              <img src="images/scatolina-slot.jpg" alt="Scatolina slot" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "slot"</h3>
+                <p class="product-desc">Coperchio a scorrimento, nessuna ferramenta utilizzata, tutto legno di noce nazionale.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Legno di ottimo pregio</span>
+                  <span class="spec-chip">Scorrimento fluido e chiusura perfetta</span>
+                  <span class="spec-chip">Finitura molto particolare</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Pezzo Unico</span>
+              <img src="images/scatolina-cofanetto.jpg" alt="Scatolina cofanetto" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "cofanetto"</h3>
+                <p class="product-desc">Sistema di apertura con perno invisibile. Estetica particolare, dimensioni ridotte.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Apertura a ribalta</span>
+                  <span class="spec-chip">Legno di rovere e abete</span>
+                  <span class="spec-chip">Bordi arrotondati</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper" style="display: flex; gap: 0.25rem;">
+              <span class="product-tag">Pezzo Unico</span>
+              <img src="images/scatolina-meraviglia1.jpg" alt="Scatolina meraviglia dettaglio 1" class="product-img" style="width: 50%;">
+              <img src="images/scatolina-meraviglia2.jpg" alt="Scatolina meraviglia dettaglio 2" class="product-img" style="width: 50%;">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "meraviglia"</h3>
+                <p class="product-desc">Box in legno di rovere con inserti in noce scuro e chiusura a calamita.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Niente ferramenta</span>
+                  <span class="spec-chip">Perno di apertura a scomparsa</span>
+                  <span class="spec-chip">Spigoli vivi e ben definiti</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/scatolina-lavanda.jpg" alt="Scatolina lavanda" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "lavanda"</h3>
+                <p class="product-desc">Legno di faggio con incastri eleganti a coda di rondine. Rivestita in panno viola sia la base che l'interno del coperchio.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Tre piccole cerniere</span>
+                  <span class="spec-chip">Chiusura a gancio</span>
+                  <span class="spec-chip">Leggera e rifinita con cura</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/scatolina-quercia.jpg" alt="Scatolina quercia" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "quercia"</h3>
+                <p class="product-desc">Legno di quercia recuperato da ceppo da ardere, lavorato finemente, con coperchio sagomato.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Due piccole cerniere</span>
+                  <span class="spec-chip">Interno in panno azzurro</span>
+                  <span class="spec-chip">Olio di lino cotto</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/scatolina-pamela.jpg" alt="Scatolina Pamela" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "Pamela"</h3>
+                <p class="product-desc">Taglio del legno a 45° per un manufatto interamente in legno di faggio con coperchio a slitta e chiusura in bronzo.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Faggio piallato</span>
+                  <span class="spec-chip">Chiusura con piccolo inserto in colore bronzo</span>
+                  <span class="spec-chip">Finitura con olio profumato</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/scatolina-luca.jpg" alt="Scatolina Luca" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "Luca"</h3>
+                <p class="product-desc">Realizzazione in rovere con apertura a ribalta con perno interno e chiusura colore oro.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Legno massiccio e ben levigato</span>
+                  <span class="spec-chip">Perno di chiusura a scomparsa</span>
+                  <span class="spec-chip">Finitura ad olio di arancio</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/scatolina-giuseppe.jpg" alt="Scatolina Giuseppe" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "Giuseppe"</h3>
+                <p class="product-desc">Creazione di faggio e noce con incastri a coda di rondine e chiusura a calamita.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Due piccole cerniere poste sul retro</span>
+                  <span class="spec-chip">Code di rondine visibili sul lato corto</span>
+                  <span class="spec-chip">Scritta fresata</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/scatolina-annamaria.jpg" alt="Scatolina Annamaria" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "Annamaria"</h3>
+                <p class="product-desc">Particolare scatolina in legno di faggio con modanatura nel coperchio che ne risalta l'intero manufatto.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Cerniere colore oro</span>
+                  <span class="spec-chip">Gancio di chiusura colore bronzo</span>
+                  <span class="spec-chip">Finitura in olio di lino cotto</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-tag">Venduto</span>
+              <img src="images/scatolina-antonio.jpg" alt="Scatolina Antonio" class="product-img" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">Scatolina "Antonio"</h3>
+                <p class="product-desc">Particolare realizzazione con rialzo interno sul quale si incastra, a perfezione, il coperchio.</p>
+                <div class="product-meta">
+                  <span class="spec-chip">Privo di ferramenta</span>
+                  <span class="spec-chip">Interno rialzato in pioppo</span>
+                  <span class="spec-chip">Modanatura del coperchio</span>
+                </div>
+              </div>
+              <a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 1rem; background: var(--bg-main); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+          <h3 style="font-size: 0.92rem; font-weight: 700; margin-bottom: 0.25rem;">Incisioni fatte a mano libera</h3>
+          <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0;">
+            Ogni scatolina può essere personalizzata con nomi, scritte, date memorabili o disegni incisi a mano grazie all'utilizzo di una fresa dedicata.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 5: ALTRO
+         ========================================================================== -->
+    <section id="altro" class="page-section">
+      <div class="bento-card col-12">
+        <div class="section-header-bar">
+          <div>
+            <div class="card-label">Novità</div>
+            <h1 class="card-title">Altri Manufatti in Legno</h1>
+            <p class="card-desc" style="margin-bottom: 0;">
+              Progetti speciali su ordinazione: taglieri in legno massello, svuotatutto, elementi decorativi e orologi da parete ricavati da sezioni di tronco.
+            </p>
+          </div>
+        </div>
+        <div class="product-grid" data-per-page="3">
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Venduto</span><img src="images/altri-bigben.jpg" alt="Modellato partendo da legno di quercia" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "bigben"</h3><p class="product-desc">Lavorato partendo da un ramo abbandonato dal torrente Zena sulle sponde in località Botteghino di Zocca, Pianoro.</p><div class="product-meta"><span class="spec-chip">Legno di quercia</span><span class="spec-chip">Orologio funzionante</span><span class="spec-chip">Impregnante marrone scuro</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Pezzo unico</span><img src="images/altri-natale.jpg" alt="Albero di natale con luce" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "natale"</h3><p class="product-desc">L'allegria del natale con legno di abete e luci led multicolore.</p><div class="product-meta"><span class="spec-chip">Legno di abete</span><span class="spec-chip">Luci led con telecomando</span><span class="spec-chip">No finitura</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Venduto</span><img src="images/altri-portacandele.jpg" alt="Caratteristico portacandele in legno di quercia e faggio a 4 posti" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "portacandele"</h3><p class="product-desc">La calda luce delle candele per serate romantiche.</p><div class="product-meta"><span class="spec-chip">A fori circolari</span><span class="spec-chip">Candele sferiche</span><span class="spec-chip">Base rialzata</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Venduto</span><img src="images/altri-sgabello.jpg" alt="Sgabello" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "sgabello"</h3><p class="product-desc">Quercia e pioppo per la creazione di uno sgabello rustico e pratico.</p><div class="product-meta"><span class="spec-chip">Quercia al naturale</span><span class="spec-chip">Seduta in pioppo levigato</span><span class="spec-chip">Impregnante ceroso all'acqua come finitura</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Venduto</span><img src="images/altri-anellino.jpg" alt="Anellino" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "anellino"</h3><p class="product-desc">Ricavato da ramo di quercia è un delizioso porta anello dal design particolare.</p><div class="product-meta"><span class="spec-chip">Foderato con panno verde</span><span class="spec-chip">Chiusura a battuta</span><span class="spec-chip">Cerniera sul retro</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Pezzo unico</span><img src="images/altri-anello.jpg" alt="Anello" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "anello"</h3><p class="product-desc">Porta anello in legno di abete con finitura in olio paglierino.</p><div class="product-meta"><span class="spec-chip">Foderato nel corpo e nel coperchio</span><span class="spec-chip">Eleganti cerniere a cilindro</span><span class="spec-chip">Buona capienza</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Venduto</span><img src="images/altri-ballerini.jpg" alt="Ballerini" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "ballerini"</h3><p class="product-desc">Base in legno di paulownia e parte aerea ricavata da rami di robinia scortecciati e levigati.</p><div class="product-meta"><span class="spec-chip">Luci a stringa USB</span><span class="spec-chip">Manufatto colorato con impregnante</span><span class="spec-chip">Punto luce elegante</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Venduto</span><img src="images/altri-mensola.jpg" alt="Mensola" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "mensola"</h3><p class="product-desc">Portaoggetti da muro, tipo mensola a quattro ripiani e inserti verticali molto suggestivi.</p><div class="product-meta"><span class="spec-chip">Schiena in legno africano</span><span class="spec-chip">Ripiani in abete</span><span class="spec-chip">Inserti verticali in legno di pino</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Venduto</span><img src="images/altri-tavolino-resina.jpg" alt="Tavolino-Resina" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "tavolino in resina"</h3><p class="product-desc">Tavolino artigianale con piano in resina e inserti in legno.</p><div class="product-meta"><span class="spec-chip">Piano in resina con inserti in legno</span><span class="spec-chip">Gambe in metallo</span><span class="spec-chip">Diametro 25 cm</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Venduto</span><img src="images/altri-tagliere3d.jpg" alt="Tagliere" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "tagliere 3d"</h3><p class="product-desc">Effetto tridimensionale ottenuto utilizzando legno di mogano, abete e faggio.</p><div class="product-meta"><span class="spec-chip">Alternanza di tagli per effetto 3D</span><span class="spec-chip">Piedini in gomma</span><span class="spec-chip">Impregnato con olio di vaselina alimentare</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Venduto</span><img src="images/altri-sogno.jpg" alt="Sogno" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "sogno"</h3><p class="product-desc">Creazione molto particolare in legno di quercia e schienale in compensato leggero.</p><div class="product-meta"><span class="spec-chip">Luci led a batteria</span><span class="spec-chip">Scelta del colore delle luci con telecomando</span><span class="spec-chip">Gancio per appenderlo al muro</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Pezzo Unico</span><img src="images/altri-ponte.jpg" alt="Ponte" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "ponte"</h3><p class="product-desc">Legno arcuato naturalmente sul quale sono stati ricavati gli alloggiamenti per le piccole piante.</p><div class="product-meta"><span class="spec-chip">Appoggi in legno di pioppo</span><span class="spec-chip">Fori per piante diametro 42 mm</span><span class="spec-chip">Impregnante noce scuro cerato</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper"><span class="product-tag">Pezzo Unico</span><img src="images/altri-piedistallo.jpg" alt="Piedistallo" class="product-img" loading="lazy" decoding="async"></div>
+            <div class="product-body"><div><h3 class="product-title">Altri manufatti "piedistallo"</h3><p class="product-desc">Portaoggetti con ripiani ottenuto con legno di canna e quercia.</p><div class="product-meta"><span class="spec-chip">Ottimo appoggio per oggetti o piante</span><span class="spec-chip">Proporzionato, non dondolante</span><span class="spec-chip">Arredo elegante per soggiorno</span></div></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Ordina su Misura</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 6: VIDEO & SOCIAL
+         ========================================================================== -->
+    <section id="video" class="page-section">
+      <div class="bento-card col-12">
+        <div class="section-header-bar">
+          <div>
+            <div class="card-label">Dalla Bottega ai Social</div>
+            <h1 class="card-title">I Video del Laboratorio</h1>
+            <p class="card-desc" style="margin-bottom: 0;">
+              Segui il racconto di come nascono le lampade, gli scrigni e i manufatti con legno di recupero nella Val di Zena.
+            </p>
+          </div>
+        </div>
+        <div class="product-grid" data-per-page="3">
+          <div class="product-card">
+            <div class="product-img-wrapper" style="background: #000; height: 210px;">
+              <video controls width="100%" height="100%" style="object-fit: contain;">
+                <source src="videos/presentazione.mp4" type="video/mp4">
+                Il tuo browser non supporta la riproduzione dei video.
+              </video>
+            </div>
+            <div class="product-body"><div><h3 class="product-title">Presentazione</h3><p class="product-desc">Un viaggio nella lavorazione manuale dei tronchi recuperati lungo il torrente Zena.</p></div><a href="#contatti" class="btn-primary" style="width: 100%; justify-content: center;">Richiedi Info</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 7: DOVE SIAMO
+         ========================================================================== -->
+    <section id="dove-siamo" class="page-section">
+      <div class="bento-grid">
+        <div class="bento-card col-6">
+          <div>
+            <div class="card-label">Geolocalizzazione</div>
+            <h1 class="card-title">Il Laboratorio in Val di Zena</h1>
+            <p class="card-desc">Mi trovo a <strong>Botteghino di Zocca</strong>, frazione situata lungo la SP36 nei pressi di Pianoro (Bologna).</p>
+            <p class="card-desc">Un ambiente immerso nella natura dell'Appennino Bolognese, dove la materia grezza recuperata dal torrente Zena e dai suoi affluenti, torna a splendere.</p>
+            <p class="card-desc">Qui è ancora possibile incontrare caprioli, daini, volpi, cinghiali e lupi. I boschi attorno forniscono quel legno naturale da cui prendono vita alcuni dei miei progetti.</p>
+            <p class="card-desc" style="margin-bottom: 0;">I percorsi ad anello sulle nostre colline attraversano luoghi di una bellezza unica e incontaminata. Un contesto naturale e suggestivo, ideale per la ricerca e il recupero dei legni trasportati dalle piene del torrente Zena.</p>
+          </div>
+        </div>
+        <div class="bento-card col-6" style="background: #2D4A3E; color: #FFF;">
+          <div>
+            <div class="card-label" style="color: #A7F3D0;">Google Maps</div>
+            <h2 class="card-title" style="color: #FFF;">Botteghino di Zocca</h2>
+            <p style="font-size: 0.9rem; color: rgba(255,255,255,0.85); margin-bottom: 0.9rem;">Visualizza la posizione del laboratorio lungo la SP36 nella Val di Zena (Pianoro, Bologna).</p>
+            <div class="map-frame-wrapper">
+              <iframe
+                src="https://www.google.com/maps?q=Botteghino+di+Zocca,+Pianoro,+BO&output=embed"
+                title="Mappa di Botteghino di Zocca su Google Maps"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Botteghino+di+Zocca,+Pianoro,+BO"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+            style="background: #FFF; color: #1C1917; width: 100%; justify-content: center; text-align: center;">
+            Apri Botteghino di Zocca su Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PAGE 8: CONTATTI & ORDINI
+         ========================================================================== -->
+    <section id="contatti" class="page-section">
+      <div class="bento-grid">
+        <div class="bento-card col-6">
+          <div class="card-label">Modulo di Contatto</div>
+          <h1 class="card-title">Invia un Messaggio o Richiesta</h1>
+          <form id="contactForm" name="contatti" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="margin-top: 0.75rem;">
+            <input type="hidden" name="form-name" value="contatti">
+            <p style="display:none;"><label>Non compilare questo campo: <input name="bot-field"></label></p>
+            <div class="form-group"><label class="form-label" for="contactName">Nome e Cognome</label><input id="contactName" name="nome" type="text" class="form-input" placeholder="Es. Mario Rossi" required></div>
+            <div class="form-group"><label class="form-label" for="contactEmail">Email di Contatto</label><input id="contactEmail" name="email" type="email" class="form-input" placeholder="mario@esempio.it" required></div>
+            <div class="form-group"><label class="form-label" for="contactSubject">Tipologia Manufatto d'Interesse</label><input id="contactSubject" name="oggetto" type="text" class="form-input" placeholder="Es. Lampade, Scatolina personalizzata..."></div>
+            <div class="form-group"><label class="form-label" for="contactMessage">Messaggio</label><textarea id="contactMessage" name="messaggio" class="form-textarea" rows="3" placeholder="Descrivi la tua idea o chiedi informazioni..." required></textarea></div>
+            <button type="submit" class="btn-primary" style="border: none; cursor: pointer; width: 100%; justify-content: center;">Invia Richiesta</button>
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+        <div class="bento-card col-6">
+          <div>
+            <div class="card-label">Canali Diretti</div>
+            <h2 class="card-title" style="font-size: 1.4rem;">Gianluca Avoni</h2>
+            <div style="margin-top: 1.25rem; display: flex; flex-direction: column; gap: 1rem;">
+              <div><div style="font-size: 0.75rem; font-weight: 700; color: var(--text-light);">TELEFONO</div><a href="tel:3355357120" style="font-weight: 700; color: var(--brand-accent); font-size: 1.1rem;">335 5357120</a></div>
+              <div><div style="font-size: 0.75rem; font-weight: 700; color: var(--text-light);">EMAIL</div><a href="mailto:gianlucaavoni@gmail.com" style="font-weight: 600; color: var(--text-main);">gianlucaavoni@gmail.com</a></div>
+              <div>
+                <div style="font-size: 0.75rem; font-weight: 700; color: var(--text-light); margin-bottom: 0.4rem;">SOCIAL MEDIA</div>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                  <a href="https://instagram.com/gianlucaavoni" target="_blank" rel="noopener" class="spec-chip">Instagram: @gianlucaavoni</a>
+                  <a href="https://facebook.com" target="_blank" rel="noopener" class="spec-chip">Facebook: Gianluca Avoni</a>
+                  <a href="https://threads.net/@gianlucaavoni" target="_blank" rel="noopener" class="spec-chip">Threads: @gianlucaavoni</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       LIGHTBOX INGRANDIMENTO FOTO CON ZOOM
+       ========================================================================== -->
+  <div id="imageLightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Visualizzazione foto ingrandita" aria-hidden="true">
+    <div class="lightbox-toolbar" aria-label="Controlli zoom">
+      <button type="button" id="zoomOutBtn" class="lightbox-tool-btn" aria-label="Riduci zoom">&minus;</button>
+      <span id="zoomLevelLabel" class="lightbox-zoom-label">100%</span>
+      <button type="button" id="zoomInBtn" class="lightbox-tool-btn" aria-label="Aumenta zoom">+</button>
+      <button type="button" id="zoomResetBtn" class="lightbox-tool-btn" aria-label="Ripristina zoom">Reset</button>
+    </div>
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Chiudi ingrandimento">&times;</button>
+    <div class="lightbox-content">
+      <div class="lightbox-viewport" id="lightboxViewport">
+        <img id="lightboxImg" src="" alt="" class="lightbox-img">
+      </div>
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       GLOBAL FOOTER
+       ========================================================================== -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div>
+        <div style="font-weight: 700; font-size: 1.05rem; margin-bottom: 0.15rem;">Il Botteghino di Gianlu</div>
+        <p class="footer-text">Artigianato unico con legno di recupero • A Botteghino di Zocca (Pianoro) nella splendida cornice della Val di Zena (Bologna)</p>
+      </div>
+      <div>
+        <a href="#home" style="color: #FFF; font-size: 0.85rem; font-weight: 600; background: rgba(255,255,255,0.1); padding: 0.45rem 0.95rem; border-radius: var(--radius-pill);">Torna In Alto &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const zoomIconSvg = `
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 3 21 3 21 9"></polyline>
+          <polyline points="9 21 3 21 3 15"></polyline>
+          <line x1="21" y1="3" x2="14" y2="10"></line>
+          <line x1="3" y1="21" x2="10" y2="14"></line>
+        </svg>
+      `;
+
+      const modal = document.getElementById('imageLightbox');
+      const viewport = document.getElementById('lightboxViewport');
+      const modalImg = document.getElementById('lightboxImg');
+      const modalCaption = document.getElementById('lightboxCaption');
+      const closeBtn = document.getElementById('lightboxClose');
+      const zoomInBtn = document.getElementById('zoomInBtn');
+      const zoomOutBtn = document.getElementById('zoomOutBtn');
+      const zoomResetBtn = document.getElementById('zoomResetBtn');
+      const zoomLevelLabel = document.getElementById('zoomLevelLabel');
+      let lastFocusedElement = null;
+
+      let scale = 1;
+      let panX = 0;
+      let panY = 0;
+      let isDragging = false;
+      let dragStartX = 0;
+      let dragStartY = 0;
+      const MIN_SCALE = 1;
+      const MAX_SCALE = 5;
+
+      function applyTransform() {
+        modalImg.style.transform = `translate3d(${panX}px, ${panY}px, 0) scale(${scale})`;
+        modalImg.classList.toggle('is-zoomed', scale > 1);
+        zoomLevelLabel.textContent = `${Math.round(scale * 100)}%`;
+      }
+
+      function setZoom(nextScale) {
+        scale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, nextScale));
+        if (scale === 1) {
+          panX = 0;
+          panY = 0;
+        }
+        applyTransform();
+      }
+
+      function resetZoom() {
+        scale = 1;
+        panX = 0;
+        panY = 0;
+        isDragging = false;
+        modalImg.classList.remove('is-dragging');
+        applyTransform();
+      }
+
+      function activatePageFromHash() {
+        const rawId = window.location.hash.replace('#', '');
+        const targetSection = rawId ? document.getElementById(rawId) : null;
+        const activeSection = (targetSection && targetSection.classList.contains('page-section'))
+          ? targetSection
+          : document.getElementById('home');
+
+        document.querySelectorAll('.page-section').forEach((sec) => {
+          sec.classList.toggle('is-active', sec === activeSection);
+        });
+
+        const activeHash = '#' + activeSection.id;
+        document.querySelectorAll('.nav-link').forEach((link) => {
+          const isCurrent = link.getAttribute('href') === activeHash;
+          link.classList.toggle('is-active-nav', isCurrent);
+          if (isCurrent) {
+            link.setAttribute('aria-current', 'page');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+
+        if (activeSection) {
+          activeSection.querySelectorAll('.product-grid').forEach((g) => {
+            if (typeof g._resetPagination === 'function') g._resetPagination();
+          });
+          window.scrollTo({ top: 0, behavior: 'auto' });
+        }
+      }
+
+      function attachZoomButtons() {
+        document.querySelectorAll('.product-grid .product-img-wrapper').forEach((wrapper) => {
+          const imgs = wrapper.querySelectorAll('img.product-img');
+          if (!imgs.length) return;
+
+          const card = wrapper.closest('.product-card');
+          const titleEl = card ? card.querySelector('.product-title') : null;
+
+          imgs.forEach((img) => {
+            img.addEventListener('click', (e) => {
+              e.preventDefault();
+              openLightbox(img, titleEl);
+            });
+          });
+
+          if (!wrapper.querySelector('.btn-zoom-img')) {
+            const primaryImg = imgs[0];
+            const labelText = titleEl
+              ? `Ingrandisci foto di ${titleEl.textContent.trim()}`
+              : (primaryImg.alt ? `Ingrandisci foto: ${primaryImg.alt}` : 'Ingrandisci foto');
+
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn-zoom-img';
+            btn.setAttribute('aria-label', labelText);
+            btn.setAttribute('title', 'Ingrandisci foto');
+            btn.innerHTML = zoomIconSvg;
+
+            btn.addEventListener('click', (e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              openLightbox(primaryImg, titleEl);
+            });
+
+            wrapper.appendChild(btn);
+          }
+        });
+      }
+
+      function setupPagination() {
+        const reverseSectionIds = new Set(['lampade', 'scatoline', 'altro']);
+
+        document.querySelectorAll('.product-grid[data-per-page]').forEach((grid) => {
+          const perPage = parseInt(grid.getAttribute('data-per-page'), 10) || 3;
+          let cards = Array.from(grid.querySelectorAll(':scope > .product-card'));
+          const parentSection = grid.closest('.page-section');
+
+          if (parentSection && reverseSectionIds.has(parentSection.id)) {
+            cards.reverse();
+            cards.forEach((card) => grid.appendChild(card));
+          }
+
+          const totalItems = cards.length;
+          const totalPages = Math.max(1, Math.ceil(totalItems / perPage));
+          let currentPage = 1;
+
+          const bar = document.createElement('div');
+          bar.className = 'pagination-bar';
+          if (totalPages <= 1) {
+            bar.hidden = true;
+          }
+
+          const info = document.createElement('div');
+          info.className = 'pagination-info';
+
+          const controls = document.createElement('div');
+          controls.className = 'pagination-controls';
+
+          const prevBtn = document.createElement('button');
+          prevBtn.type = 'button';
+          prevBtn.className = 'page-btn';
+          prevBtn.textContent = '← Precedente';
+
+          const nextBtn = document.createElement('button');
+          nextBtn.type = 'button';
+          nextBtn.className = 'page-btn';
+          nextBtn.textContent = 'Successiva →';
+
+          const pageButtons = [];
+          for (let p = 1; p <= totalPages; p++) {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'page-btn';
+            btn.textContent = String(p);
+            btn.setAttribute('aria-label', `Vai alla pagina ${p}`);
+            btn.addEventListener('click', () => renderPage(p, true));
+            pageButtons.push(btn);
+          }
+
+          prevBtn.addEventListener('click', () => {
+            if (currentPage > 1) renderPage(currentPage - 1, true);
+          });
+
+          nextBtn.addEventListener('click', () => {
+            if (currentPage < totalPages) renderPage(currentPage + 1, true);
+          });
+
+          controls.appendChild(prevBtn);
+          pageButtons.forEach((btn) => controls.appendChild(btn));
+          controls.appendChild(nextBtn);
+
+          bar.appendChild(info);
+          bar.appendChild(controls);
+          grid.insertAdjacentElement('afterend', bar);
+
+          function renderPage(page, shouldScroll) {
+            currentPage = Math.min(Math.max(1, page), totalPages);
+            const start = (currentPage - 1) * perPage;
+            const end = start + perPage;
+
+            cards.forEach((card, idx) => {
+              card.classList.toggle('is-hidden-page', idx < start || idx >= end);
+            });
+
+            const firstShown = totalItems === 0 ? 0 : start + 1;
+            const lastShown = Math.min(end, totalItems);
+            info.textContent = `Visualizzati ${firstShown}–${lastShown} di ${totalItems} (Pagina ${currentPage} di ${totalPages})`;
+
+            prevBtn.disabled = currentPage === 1;
+            nextBtn.disabled = currentPage === totalPages;
+
+            pageButtons.forEach((btn, idx) => {
+              const isActive = (idx + 1) === currentPage;
+              btn.classList.toggle('is-active', isActive);
+              if (isActive) {
+                btn.setAttribute('aria-current', 'page');
+              } else {
+                btn.removeAttribute('aria-current');
+              }
+            });
+
+            if (shouldScroll) {
+              const section = grid.closest('.page-section');
+              if (section) {
+                section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }
+            }
+          }
+
+          grid._resetPagination = () => renderPage(1, false);
+          renderPage(1, false);
+        });
+      }
+
+      window.addEventListener('hashchange', activatePageFromHash);
+
+      function openLightbox(img, titleEl) {
+        lastFocusedElement = document.activeElement;
+        const fullSrc = img.getAttribute('data-fullsrc') || img.currentSrc || img.src;
+        const titleText = titleEl ? titleEl.textContent.trim() : '';
+        const altText = (img.alt || '').trim();
+
+        resetZoom();
+        modalImg.src = fullSrc;
+        modalImg.alt = altText || titleText || 'Foto ingrandita';
+
+        if (titleText && altText && titleText.toLowerCase() !== altText.toLowerCase()) {
+          modalCaption.textContent = `${titleText} — ${altText}`;
+        } else {
+          modalCaption.textContent = titleText || altText;
+        }
+        modalCaption.style.display = modalCaption.textContent ? 'block' : 'none';
+
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
+      }
+
+      function closeLightbox() {
+        if (!modal.classList.contains('is-open')) return;
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        resetZoom();
+        modalImg.src = '';
+        document.body.style.overflow = '';
+        if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+          lastFocusedElement.focus();
+        }
+      }
+
+      zoomInBtn.addEventListener('click', () => setZoom(scale + 0.5));
+      zoomOutBtn.addEventListener('click', () => setZoom(scale - 0.5));
+      zoomResetBtn.addEventListener('click', resetZoom);
+
+      modalImg.addEventListener('dblclick', (e) => {
+        e.stopPropagation();
+        if (scale > 1) {
+          resetZoom();
+        } else {
+          setZoom(2.2);
+        }
+      });
+
+      viewport.addEventListener('wheel', (e) => {
+        if (!modal.classList.contains('is-open')) return;
+        e.preventDefault();
+        const delta = e.deltaY < 0 ? 0.35 : -0.35;
+        setZoom(scale + delta);
+      }, { passive: false });
+
+      modalImg.addEventListener('mousedown', (e) => {
+        if (scale <= 1) return;
+        e.preventDefault();
+        isDragging = true;
+        dragStartX = e.clientX - panX;
+        dragStartY = e.clientY - panY;
+        modalImg.classList.add('is-dragging');
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!isDragging) return;
+        panX = e.clientX - dragStartX;
+        panY = e.clientY - dragStartY;
+        applyTransform();
+      });
+
+      window.addEventListener('mouseup', () => {
+        if (!isDragging) return;
+        isDragging = false;
+        modalImg.classList.remove('is-dragging');
+      });
+
+      closeBtn.addEventListener('click', closeLightbox);
+
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal || e.target === viewport) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (!modal.classList.contains('is-open')) return;
+        if (e.key === 'Escape') {
+          closeLightbox();
+        } else if (e.key === '+' || e.key === '=') {
+          setZoom(scale + 0.5);
+        } else if (e.key === '-') {
+          setZoom(scale - 0.5);
+        } else if (e.key === '0') {
+          resetZoom();
+        }
+      });
+
+      function setupContactForm() {
+        const form = document.getElementById('contactForm');
+        const statusEl = document.getElementById('formStatus');
+        if (!form || !statusEl) return;
+
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const nome = document.getElementById('contactName').value.trim();
+          const email = document.getElementById('contactEmail').value.trim();
+          const oggetto = document.getElementById('contactSubject').value.trim() || 'Richiesta informazioni';
+          const messaggio = document.getElementById('contactMessage').value.trim();
+
+          const formData = new FormData(form);
+          const submitBtn = form.querySelector('button[type="submit"]');
+          if (submitBtn) submitBtn.disabled = true;
+
+          statusEl.className = 'form-status is-visible';
+          statusEl.textContent = 'Invio in corso...';
+
+          try {
+            const response = await fetch('/', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+              body: new URLSearchParams(formData).toString()
+            });
+
+            if (response.ok) {
+              statusEl.className = 'form-status is-visible';
+              statusEl.textContent = 'Richiesta inviata con successo! Grazie per avermi contattato, ti risponderò al più presto.';
+              form.reset();
+            } else {
+              throw new Error('Risposta non valida dal server');
+            }
+          } catch (err) {
+            const subject = encodeURIComponent(`[Il Botteghino di Gianlu] ${oggetto}`);
+            const body = encodeURIComponent(
+              `Nome: ${nome}\nEmail: ${email}\nManufatto d'interesse: ${oggetto}\n\nMessaggio:\n${messaggio}`
+            );
+            statusEl.className = 'form-status is-error';
+            statusEl.innerHTML = `Non è stato possibile inviare automaticamente dal browser. <a href="mailto:gianlucaavoni@gmail.com?subject=${subject}&body=${body}" style="text-decoration:underline;font-weight:700;">Clicca qui per inviare la mail manualmente</a> oppure scrivi a <strong>gianlucaavoni@gmail.com</strong>.`;
+          } finally {
+            if (submitBtn) submitBtn.disabled = false;
+          }
+        });
+      }
+
+      function init() {
+        attachZoomButtons();
+        setupPagination();
+        setupContactForm();
+        activatePageFromHash();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+
+</body>
+</html>
