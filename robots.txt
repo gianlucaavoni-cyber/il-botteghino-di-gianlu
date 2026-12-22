@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://il-botteghino-di-gianlu.netlify.app/sitemap.xml
